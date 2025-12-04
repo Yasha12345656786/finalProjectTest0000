@@ -1,0 +1,4 @@
+PyAutoGUI~=0.9.54
+pytest~=9.0.1
+selenium~=4.38.0
+allure-python-commons~=2.15.2
